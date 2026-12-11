@@ -1,0 +1,7 @@
+# NAME        MODEL                QUANT   (one GPU job per line; each job runs batch limits 16, 64 and 256)
+q4b-bf16      Qwen/Qwen3-4B        none
+q4b-fp8       Qwen/Qwen3-4B        fp8
+q4b-awq       Qwen/Qwen3-4B-AWQ    none
+q8b-bf16      Qwen/Qwen3-8B        none
+q8b-fp8       Qwen/Qwen3-8B        fp8
+q8b-awq       Qwen/Qwen3-8B-AWQ    none
